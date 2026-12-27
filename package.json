@@ -1,6 +1,6 @@
 {
-  "name": "@louisremi/dsh-oidc-login",
-  "version": "0.3.0",
+  "name": "@dsh-software-factory/dsh-oidc-login",
+  "version": "0.4.0",
   "description": "DeepSeek Harness plugin: sign in to dsh web with any OpenID Connect provider (e.g. Pocket ID or Authelia), next to dsh's own token and remote login.",
   "keywords": [
     "authelia",
@@ -16,12 +16,12 @@
   "author": "louisremi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/louisremi/dsh-oidc-login.git"
+    "url": "git+https://github.com/DshSoftwareFactory/dsh-oidc-login.git"
   },
   "bugs": {
-    "url": "https://github.com/louisremi/dsh-oidc-login/issues"
+    "url": "https://github.com/DshSoftwareFactory/dsh-oidc-login/issues"
   },
-  "homepage": "https://github.com/louisremi/dsh-oidc-login#readme",
+  "homepage": "https://github.com/DshSoftwareFactory/dsh-oidc-login#readme",
   "type": "module",
   "exports": {
     ".": "./dist/index.js",
