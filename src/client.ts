@@ -17,7 +17,7 @@ interface OidcModuleLoader {
 const loader = (window as unknown as { __ModuleLoader__: OidcModuleLoader }).__ModuleLoader__;
 
 loader.load({
-  id: '@louisremi/dsh-oidc-login',
+  id: '@dsh-software-factory/dsh-oidc-login',
   factory(require: (specifier: string) => unknown) {
     const React = require('react') as {
       createElement(type: unknown, props?: unknown, ...children: unknown[]): unknown;

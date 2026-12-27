@@ -1,4 +1,4 @@
-# @louisremi/dsh-oidc-login
+# @dsh-software-factory/dsh-oidc-login
 
 Sign in to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 `dsh web` with any **OpenID Connect** provider, for example a self-hosted
@@ -16,6 +16,23 @@ Sign in to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
   invalid configuration (e.g. an empty allow-list) **fails closed**: no
   sign-in route and no provider.
 - Zero runtime dependencies (`fetch` + `node:crypto`). Requires dsh ≥ 0.2.3-alpha.2.
+
+## Install
+
+```sh
+dsh plugin --profile web add @dsh-software-factory/dsh-oidc-login
+```
+
+### Coming from `@louisremi/dsh-oidc-login`
+
+The package had that name up to 0.3.0. Replace it instead of adding the new one next to it, which would load the plugin twice:
+
+```sh
+dsh plugin --profile web remove @louisremi/dsh-oidc-login
+dsh plugin --profile web add @dsh-software-factory/dsh-oidc-login
+```
+
+Then restart the Harness. The plugin's id in `cordis.patch.yml` is unchanged, so your settings still apply.
 
 ## Configuration
 
